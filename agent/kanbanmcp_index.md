@@ -5,8 +5,8 @@ Every rule and skill you install from KanbanMCP, with the address of its raw fil
 | Name | Kind | Address | Hash |
 |---|---|---|---|
 | `kanbanmcp` | rule | https://kanbanmcp.com/agent/kanbanmcp_rule.md | `1cdbf423ef986b` |
-| `kanbanmcp-manual` | skill | https://kanbanmcp.com/agent/kanbanmcp_manual.md | `1ff0fcefb7dd0d` |
-| `kanbanmcp-update` | skill | https://kanbanmcp.com/agent/kanbanmcp_update.md | `1ccf2b5fc9cc3a` |
+| `kanbanmcp-manual` | skill | https://kanbanmcp.com/agent/kanbanmcp_manual.md | `1627113d8cdf50` |
+| `kanbanmcp-update` | skill | https://kanbanmcp.com/agent/kanbanmcp_update.md | `010464a0739a42` |
 | `kanbanmcp-plan-project` | skill | https://kanbanmcp.com/agent/kanbanmcp_plan-project.md | `1092899d7e6ae6` |
 | `kanbanmcp-new-card` | skill | https://kanbanmcp.com/agent/kanbanmcp_new-card.md | `16b48c638f0980` |
 | `kanbanmcp-capture-work` | skill | https://kanbanmcp.com/agent/kanbanmcp_capture-work.md | `01248f1acf606a` |

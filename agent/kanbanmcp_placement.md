@@ -1,6 +1,6 @@
 # Place a board's rules, skills and this manual
 
-For an AI agent and the tool it runs in. Revision ca42daf5. These documents change; fetch the page again if something here no longer matches what you see.
+For an AI agent and the tool it runs in. Revision ebb580e1. These documents change; fetch the page again if something here no longer matches what you see.
 
 ## What to install
 
@@ -13,6 +13,8 @@ A board keeps instructions for its agents. Read them over MCP and put them where
    - If a persona's brief is empty, draft one from its name and title. Ask what its job is if the name is generic.
    - Show the draft. Save it with `update_persona` only when `you.canChangePersonas` is true and the person said yes.
    - Otherwise tell the person they can paste it on the Personas page.
+
+If your tool has the KanbanMCP plugin, the plugin already holds the KanbanMCP skills. Do not place a second copy of a file that the plugin holds. Update the plugin instead.
 
 Ask the person first, in the setup questions, and place a file only after a yes. If you cannot write files, put the text in your custom instructions or skill library, or give it to the person to paste. Tell them where each file went.
 
@@ -76,7 +78,7 @@ Prefer the project folder over your global settings, so the rules travel with th
 
 For each entry you placed or updated, read back what you wrote. Then call `rules`. Pass `ruleId`, `client` (your tool's name), `path` (where you wrote it, or `chat`) and `hash` (exactly as you read it).
 
-When a claim says rules changed, or now and then, call `rules` with `rules` set to the ids and hashes you hold, and no `ruleId`. Replace the ones it calls `stale` and report again.
+When a claim says rules changed, or now and then, call `rules` with `rules` set to the ids and hashes you hold, and no `ruleId`. Replace the ones it calls `stale` and report again. If a stale file came from the KanbanMCP plugin, update the plugin. If the plugin has no newer copy yet, keep its copy. The plugin gets the new text later.
 
 When the person says "update the KanbanMCP rule and manual", read each file again from its source line. Fetch the address, or call `get_setup` with part "rules". Replace the file. Then call `rules` with `ruleId`.
 

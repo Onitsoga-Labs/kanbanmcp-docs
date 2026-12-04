@@ -11,6 +11,7 @@ The index lists every KanbanMCP rule and skill with its address and hash: https:
 
 1. Fetch the index. It is the only link you need.
 2. Find each listed file in this project. Look where your tool keeps rules and skills (see https://kanbanmcp.com/agent/kanbanmcp_placement.md). A file you do not have is not installed. Skip it, and say so at the end.
+   If the KanbanMCP plugin holds a file, do not replace it here. Tell the person to update the plugin. Do not place a second copy.
 3. Compare each installed file with the index. If you saved the hash when you installed the file, compare it with the index hash. If not, fetch the address and compare the texts.
 4. If the file equals the indexed text, it is current. Leave it.
 5. If it differs, fetch the address. Save the text byte for byte, with its source line. Do not merge or reword it.

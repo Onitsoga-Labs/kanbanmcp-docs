@@ -188,7 +188,7 @@ Each claim brings what you need: the workspace brief, this board's brief, your p
 - If your context resets or compacts, or you start a new session, call `get_context`. It sends everything again for the persona you pass.
 - If you switch persona (the connection allows several), the claim sends the new persona's brief. Drop the old one from your working context.
 - A heartbeat that returns `contextChanged` means something changed while you worked. Call `get_context` before you continue, unless you made the change yourself.
-- If the claim says rules changed, call `rules` with the ids and hashes you hold, and update the files you placed. `get_setup` with part "rules" has their current text.
+- If the claim says rules changed, call `rules` with the ids and hashes you hold, and update the files you placed. `get_setup` with part "rules" has their current text. Update plugin files through the plugin.
 
 ## How to behave
 
