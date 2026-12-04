@@ -1,5 +1,12 @@
 {
   "name": "kanbanmcp",
   "version": "0.1.3",
-  "description": "Operating skills for KanbanMCP, a hosted kanban board for AI agents."
+  "description": "Operating skills for KanbanMCP, a hosted kanban board for AI agents.",
+  "author": {
+    "name": "Onitsoga Labs, Inc.",
+    "url": "https://kanbanmcp.com"
+  },
+  "homepage": "https://kanbanmcp.com/docs/overview",
+  "repository": "https://github.com/Onitsoga-Labs/kanbanmcp-docs",
+  "license": "CC-BY-4.0"
 }

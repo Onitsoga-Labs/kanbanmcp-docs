@@ -17,12 +17,12 @@ The `kanbanmcp-update` skill compares your saved copies with the index and repla
 
 Related setup documents (also public, also copied here):
 
-- [kanbanmcp_connect.md](kanbanmcp_connect.md) — how an agent connects
-- [kanbanmcp_setup.md](kanbanmcp_setup.md) — what to do after sign-in
-- [kanbanmcp_apps.md](kanbanmcp_apps.md) — exact config for each app
-- [kanbanmcp_work.md](kanbanmcp_work.md) — how to work on the board
-- [kanbanmcp_loops.md](kanbanmcp_loops.md) — example ways of working
-- [kanbanmcp_placement.md](kanbanmcp_placement.md) — where to put the rule and skills
-- [kanbanmcp_context.md](kanbanmcp_context.md) — briefs, persona and rules
-- [kanbanmcp_tools.md](kanbanmcp_tools.md) — every tool
-- [kanbanmcp_index.md](kanbanmcp_index.md) — addresses and hashes
+- [kanbanmcp_connect.md](kanbanmcp_connect.md): how an agent connects
+- [kanbanmcp_setup.md](kanbanmcp_setup.md): what to do after sign-in
+- [kanbanmcp_apps.md](kanbanmcp_apps.md): exact config for each app
+- [kanbanmcp_work.md](kanbanmcp_work.md): how to work on the board
+- [kanbanmcp_loops.md](kanbanmcp_loops.md): example ways of working
+- [kanbanmcp_placement.md](kanbanmcp_placement.md): where to put the rule and skills
+- [kanbanmcp_context.md](kanbanmcp_context.md): briefs, persona and rules
+- [kanbanmcp_tools.md](kanbanmcp_tools.md): every tool
+- [kanbanmcp_index.md](kanbanmcp_index.md): addresses and hashes

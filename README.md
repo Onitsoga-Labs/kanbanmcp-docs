@@ -59,7 +59,7 @@ The always-on rule for other tools is [agent/kanbanmcp_rule.md](agent/kanbanmcp_
 
 ## Registry
 
-Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1). The `server.json` in this repository matches that published entry, with a `repository` field pointing here. The Server Card is in `server-card.json`, also published at https://kanbanmcp.com/mcp/server-card.
+Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1). The `server.json` in this repository adds a `repository` field pointing here. The published 0.1.1 entry does not have that field yet. The Server Card is in `server-card.json`, also published at https://kanbanmcp.com/mcp/server-card.
 
 ## What is in this repo
 
