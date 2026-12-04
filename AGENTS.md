@@ -6,6 +6,7 @@ This repo is public. Anyone can read it, and its history stays public for ever. 
 
 - Markdown docs, setup prompts, `README.md` and `llms.txt`.
 - Registry metadata: `server.json`, `server-card.json`, `glama.json` and `smithery.yaml`.
+- Client config that directories read: `.mcp.json` and `gemini-extension.json`. Use the placeholder workspace address, never a real one.
 - Images, such as the logo.
 - Config examples inside Markdown: JSON, TOML, YAML and shell lines that a client needs. Write the MCP URL as `https://kanbanmcp.com/your-workspace`.
 - Text that is already public on kanbanmcp.com. Copy it exactly. If a copy here disagrees with the site, the site is right.
