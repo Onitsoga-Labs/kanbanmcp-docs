@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-capture-work
-description: Capture work that already exists as cards on a KanbanMCP board. Reads code to-dos, docs, issues, failing tests, a log or a single bug report. Checks the board for duplicates, then writes linked cards with context, ranks them by priority and assigns them by persona brief. Use when asked to "capture the to-dos", "add the open work to the board", "turn this bug report into a card", "import the issues" or "scan the project for work".
+description: "Capture work that already exists as cards on a KanbanMCP board. Reads code to-dos, docs, issues, failing tests, a log or a single bug report. Checks the board for duplicates, then writes linked cards with context, ranks them by priority and assigns them by persona brief. Use when asked to \"capture the to-dos\", \"add the open work to the board\", \"turn this bug report into a card\", \"import the issues\" or \"scan the project for work\"."
 ---
 
 # Capture work

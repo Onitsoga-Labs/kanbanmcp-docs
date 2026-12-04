@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-work-as-persona
-description: Work a KanbanMCP board as one persona, in one pass, without waiting for a person. Builds a queue of the cards that fit the persona's brief, highest priority first, works them one at a time, blocks what it cannot finish and raises what a person must decide. No loop and no time limit by default. Sub-agents, a loop and a time limit are options that apply only when the person asks. Use when asked to "work as the reviewer", "work as <persona>", "act as a builder on the board" or "run one persona".
+description: "Work a KanbanMCP board as one persona, in one pass, without waiting for a person. Builds a queue of the cards that fit the persona's brief, highest priority first, works them one at a time, blocks what it cannot finish and raises what a person must decide. No loop and no time limit by default. Sub-agents, a loop and a time limit are options that apply only when the person asks. Use when asked to \"work as the reviewer\", \"work as a persona\", \"act as a builder on the board\" or \"run one persona\"."
 ---
 
 # Work as a persona

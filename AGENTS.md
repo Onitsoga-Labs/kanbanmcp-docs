@@ -8,7 +8,7 @@ This repo is public. Anyone can read it, and its history stays public for ever. 
 - Registry metadata: `server.json`, `server-card.json`, `glama.json` and `smithery.yaml`.
 - Client config that directories read: `.mcp.json` and `gemini-extension.json`. Use the placeholder workspace address, never a real one.
 - Plugin and marketplace manifests for coding clients: `.claude-plugin/`, `plugin.json`, `.cursor-plugin/`, `.antigravity-plugin/`, `.devin-plugin/`, `.agents/plugins/` and `mcp_config.json`. They hold names, links and a prompt for the workspace address, never a real address.
-- `skills/<name>/SKILL.md`: copies of the skills in `agent/`. Change `agent/` first, then copy. Keep each `description` valid YAML (quote it if it holds a colon followed by a space).
+- `agent/*.md`, `skills/<name>/SKILL.md` and `clients/cursor/rules/kanbanmcp.mdc`: a mirror of the files on kanbanmcp.com. The KanbanMCP maintainers write them with a sync from the source, which also raises the plugin version. Do not edit them here. A hand edit is overwritten by the next sync. `agent/README.md` is the one file in `agent/` that this repo owns.
 - Images, such as the logo.
 - Config examples inside Markdown: JSON, TOML, YAML and shell lines that a client needs. Write the MCP URL as `https://kanbanmcp.com/your-workspace`.
 - Text that is already public on kanbanmcp.com. Copy it exactly. If a copy here disagrees with the site, the site is right.

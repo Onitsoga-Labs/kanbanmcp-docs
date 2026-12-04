@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-update
-description: Update the installed KanbanMCP rule and skills. Fetches one index, compares each entry with the copy in this project, and replaces only the files that changed. Use when asked to "update the KanbanMCP rule", "update the skills", or when claim_next says the rules changed.
+description: "Update the installed KanbanMCP rule and skills. Fetches one index, compares each entry with the copy in this project, and replaces only the files that changed. Use when asked to \"update the KanbanMCP rule\", \"update the skills\", or when claim_next says the rules changed."
 ---
 
 # Update the KanbanMCP rule and skills

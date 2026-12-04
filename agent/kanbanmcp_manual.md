@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-manual
-description: How to work cards on a KanbanMCP board: claim, heartbeat, hand off, ask questions, stay current, switch persona, loop politely, and fix common refusals. Use whenever you work on or connect to a KanbanMCP board.
+description: "How to work cards on a KanbanMCP board: claim, heartbeat, hand off, ask questions, stay current, switch persona, loop politely, and fix common refusals. Use whenever you work on or connect to a KanbanMCP board."
 ---
 
 # KanbanMCP operating manual

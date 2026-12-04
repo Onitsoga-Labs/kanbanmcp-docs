@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-new-card
-description: Create one KanbanMCP card with plenty of context. Reads the project, checks the board for a duplicate, drafts the card, asks short questions with suggested answers in a table, then creates it. The person may name the column. If not, the agent picks one. Use when asked to "add a card", "make a card for X", "put this on the board" or "log this".
+description: "Create one KanbanMCP card with plenty of context. Reads the project, checks the board for a duplicate, drafts the card, asks short questions with suggested answers in a table, then creates it. The person may name the column. If not, the agent picks one. Use when asked to \"add a card\", \"make a card for X\", \"put this on the board\" or \"log this\"."
 ---
 
 # New card

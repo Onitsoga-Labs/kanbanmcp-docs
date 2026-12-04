@@ -1,6 +1,6 @@
 # Agent rules, skills and setup files
 
-These are the public files agents install or read. They are exact copies of [kanbanmcp.com/agent](https://kanbanmcp.com/agent/kanbanmcp_index.md), taken on 3 December 2026. Keep them as they are so the hashes in [kanbanmcp_index.md](kanbanmcp_index.md) still match. If a file here disagrees with the site, trust the site and refresh from the live URL.
+These are the public files agents install or read. They are exact copies of [kanbanmcp.com/agent](https://kanbanmcp.com/agent/kanbanmcp_index.md), kept in step with the site by a sync after each release. Do not edit them here, so the hashes in [kanbanmcp_index.md](kanbanmcp_index.md) still match. If a file here disagrees with the site, trust the site and refresh from the live URL.
 
 The `kanbanmcp-update` skill compares your saved copies with the index and replaces only what changed.
 

@@ -42,7 +42,7 @@ Per-client guides and copy-paste prompts are in [setup](setup). The always-on ru
 
 ## Install the skills in your coding agent
 
-The seven KanbanMCP skills are in [skills](skills), one folder each with a `SKILL.md`. They are copies of the files in [agent](agent). Two of them have their `description` line in quotes, so that strict YAML readers can load them. The text is otherwise the same. Plans and limits are on the [pricing page](https://kanbanmcp.com/pricing), and the product docs are at [kanbanmcp.com/docs](https://kanbanmcp.com/docs).
+The seven KanbanMCP skills are in [skills](skills), one folder each with a `SKILL.md`. They are exact copies of the files in [agent](agent). Plans and limits are on the [pricing page](https://kanbanmcp.com/pricing), and the product docs are at [kanbanmcp.com/docs](https://kanbanmcp.com/docs).
 
 | Client | Install | What you get |
 |---|---|---|
@@ -75,4 +75,4 @@ Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1).
 | [docs](docs) | Public product docs |
 | [media](media) | Logo and icon, also served from kanbanmcp.com |
 
-The copies in `docs` and `agent` were taken from the site on 3 December 2026. If they drift, trust the live pages.
+The copies in `agent` and `skills` follow the site after each release. The copies in `docs` were taken from the site on 3 December 2026. If they drift, trust the live pages.

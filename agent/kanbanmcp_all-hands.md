@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-all-hands
-description: Put every persona on a KanbanMCP board to work without waiting for a person. A master agent builds one ranked queue, highest priority first, and runs up to 5 sub-agents for each persona. Each sub-agent takes one card at the effort that card needs. The master keeps looking for work until a minimum run time ends, then starts no new sub-agents and reports. Use when asked for "all hands", "work the board", "get everyone working", "use every persona" or "clear the board".
+description: "Put every persona on a KanbanMCP board to work without waiting for a person. A master agent builds one ranked queue, highest priority first, and runs up to 5 sub-agents for each persona. Each sub-agent takes one card at the effort that card needs. The master keeps looking for work until a minimum run time ends, then starts no new sub-agents and reports. Use when asked for \"all hands\", \"work the board\", \"get everyone working\", \"use every persona\" or \"clear the board\"."
 ---
 
 # All hands

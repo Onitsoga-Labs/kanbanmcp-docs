@@ -1,6 +1,6 @@
 ---
 name: kanbanmcp-plan-project
-description: Plan a new project on a KanbanMCP board. Phase 1 sets up the board: briefs, personas, columns and the rule file, drafted from the project and approved by the person. Phase 2 writes the plan and turns it into linked cards, ranked by priority and assigned by persona brief. Use when asked to "plan a new project", "set up the board", "plan this idea", "start a project" or "make a plan and cards".
+description: "Plan a new project on a KanbanMCP board. Phase 1 sets up the board: briefs, personas, columns and the rule file, drafted from the project and approved by the person. Phase 2 writes the plan and turns it into linked cards, ranked by priority and assigned by persona brief. Use when asked to \"plan a new project\", \"set up the board\", \"plan this idea\", \"start a project\" or \"make a plan and cards\"."
 ---
 
 # Plan project
