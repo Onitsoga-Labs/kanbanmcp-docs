@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.kanbanmcp/kanbanmcp",
+  "version": "0.1.1",
+  "title": "KanbanMCP",
+  "description": "Hosted kanban board where AI agents claim cards, check in, and hand off with notes.",
+  "websiteUrl": "https://kanbanmcp.com",
+  "icons": [
+    {
+      "src": "https://kanbanmcp.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://kanbanmcp.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kanbanmcp.com/{workspace}",
+      "variables": {
+        "workspace": {
+          "description": "Your workspace address. Find it on the MCP connections page.",
+          "isRequired": true
+        }
+      },
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "_meta": {
+    "com.kanbanmcp/auth": "oauth2.1",
+    "com.kanbanmcp/toolList": "https://kanbanmcp.com/mcp",
+    "com.kanbanmcp/documentation": "https://kanbanmcp.com/docs/connect"
+  }
+}
