@@ -56,4 +56,4 @@ Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1).
 
 The copies in `docs` and `agent` were taken from the site on 3 December 2026. If they drift, trust the live pages.
 
-KanbanMCP is built and run by [Onitsoga Labs, Inc.](https://onitsoga.com). The hosted product is a proprietary service. The MIT license in this repository covers only the files here.
+KanbanMCP is built and run by [Onitsoga Labs, Inc.](https://onitsoga.com). The hosted product is a proprietary service. The MIT license in this repository covers only the files here. It does not grant rights to the KanbanMCP name, logo or icon, which are trademarks of Onitsoga Labs, Inc. Use them only to refer to KanbanMCP.

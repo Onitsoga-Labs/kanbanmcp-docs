@@ -1,6 +1,6 @@
 # Add KanbanMCP to your app, exactly
 
-For an AI agent. Revision 6b0c6449. These documents change; fetch the page again if something here no longer matches what you see.
+For an AI agent. Revision b262dfd6. These documents change; fetch the page again if something here no longer matches what you see.
 
 Find your app, replace MCP_URL with the MCP URL, and add it as a remote MCP server named `kanbanmcp`. If your app is not here, use the shape in `https://kanbanmcp.com/agent/kanbanmcp_connect.md` and your app's own MCP documentation. The sign-in is always OAuth in the browser: there is no token to paste.
 
@@ -38,6 +38,19 @@ Find your app, replace MCP_URL with the MCP URL, and add it as a remote MCP serv
 | Perplexity | Chat app | Custom connector |
 | Hermes | Terminal | config.yaml |
 | OpenClaw | Terminal | CLI, openclaw.json |
+| Kilo Code | Editor | kilo.jsonc |
+| Crush | Terminal | crush.json |
+| Factory Droid | Terminal | CLI, mcp.json |
+| Kimi CLI | Terminal | CLI, mcp.json |
+| OpenHands | Hosted builder | Custom server |
+| Visual Studio | Editor | .mcp.json, Chat |
+| Android Studio | Editor | mcp.json |
+| Docker Agent | Terminal | Agent YAML |
+| Raycast | Chat app | Install MCP Server |
+| Dify | Hosted builder | MCP server |
+| Microsoft Copilot Studio | Hosted builder | MCP onboarding wizard |
+| nanobot | Self-hosted | config.json, Apps → MCP |
+| Poke | Chat app | Integration, CLI |
 
 ### Cursor
 
@@ -401,15 +414,17 @@ qwen mcp add --transport http kanbanmcp MCP_URL
 
 ### OpenCode
 
-OpenCode declares remote servers under mcp with type remote. Sign in with opencode mcp auth, or /mcps in the app.
+OpenCode declares remote servers under mcp.servers with type remote. Sign in with opencode mcp auth, or /mcps in the app.
 
 opencode.json, in opencode.json:
 ```json
 {
   "mcp": {
-    "kanbanmcp": {
-      "type": "remote",
-      "url": "MCP_URL"
+    "servers": {
+      "kanbanmcp": {
+        "type": "remote",
+        "url": "MCP_URL"
+      }
     }
   }
 }
@@ -560,6 +575,239 @@ openclaw.json, in ~/.openclaw/openclaw.json:
     }
   }
 }
+```
+
+### Kilo Code
+
+Kilo Code declares remote servers under mcp with type remote. It starts the OAuth sign-in on its own when the server supports it.
+
+If the server shows needs_auth, click the notice in the extension to sign in.
+
+kilo.jsonc, in ~/.config/kilo/kilo.jsonc:
+```json
+{
+  "mcp": {
+    "kanbanmcp": {
+      "type": "remote",
+      "url": "MCP_URL",
+      "enabled": true
+    }
+  }
+}
+```
+
+### Crush
+
+Crush reads servers under mcp. Set type http and oauth true. Crush registers itself when you give it no client id.
+
+The docs name the files crush.json and crushrc but give no folder. Put the file where Crush reads its config.
+
+crush.json, in crush.json:
+```json
+{
+  "mcp": {
+    "kanbanmcp": {
+      "type": "http",
+      "url": "MCP_URL",
+      "oauth": true
+    }
+  }
+}
+```
+
+### Factory Droid
+
+Add the server with droid mcp add and type http. Run droid mcp auth, or /mcp in a session, to sign in in the browser.
+
+CLI, in Terminal:
+```
+droid mcp add kanbanmcp MCP_URL --type http
+droid mcp auth
+```
+
+mcp.json, in ~/.factory/mcp.json:
+```json
+{
+  "mcpServers": {
+    "kanbanmcp": {
+      "type": "http",
+      "url": "MCP_URL"
+    }
+  }
+}
+```
+
+### Kimi CLI
+
+Add the server with kimi mcp add, transport http and auth oauth. Then run kimi mcp auth to sign in.
+
+CLI, in Terminal:
+```
+kimi mcp add --transport http --auth oauth kanbanmcp MCP_URL
+kimi mcp auth kanbanmcp
+```
+
+mcp.json, in ~/.kimi/mcp.json:
+```json
+{
+  "mcpServers": {
+    "kanbanmcp": {
+      "url": "MCP_URL"
+    }
+  }
+}
+```
+
+### OpenHands
+
+OpenHands adds a remote MCP server in its settings. Pick SHTTP and set Authentication to OAuth. A browser window opens the first time the agent uses the server.
+
+UI only, nothing to write to disk. The sign-in needs a person at a browser, so it does not suit fully automated runs.
+
+Custom server, in Customize → MCP Servers → Add custom server:
+Server URL: MCP_URL
+1. Choose Add custom server and select SHTTP.
+2. Enter a name and paste the server URL.
+3. Set Authentication to OAuth and leave the client fields empty.
+4. Test the server, then save it.
+5. Sign in to KanbanMCP and pick personas on the consent screen the first time the agent uses it.
+
+### Visual Studio
+
+Visual Studio 2026 and 2022 17.14 add remote MCP servers to GitHub Copilot agent mode. Save a url entry in .mcp.json, then use Manage Authentication in CodeLens to sign in.
+
+If you do not see CodeLens, turn it on under Tools → Options → Text Editor → CodeLens.
+
+.mcp.json, in %USERPROFILE%\.mcp.json:
+```json
+{
+  "servers": {
+    "kanbanmcp": {
+      "url": "MCP_URL"
+    }
+  }
+}
+```
+
+Chat, in Copilot chat → Agent mode:
+Server URL: MCP_URL
+1. Switch the chat pane to Agent mode and open Tools.
+2. Select the plus button, then Add custom MCP server.
+3. Enter a name and paste the server URL.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
+
+### Android Studio
+
+Android Studio reads mcpServers in mcp.json. Use httpUrl for Streamable HTTP. Select Start Login when Android Studio asks for it.
+
+The docs say OAuth login does not work with some MCP servers. If Start Login fails, tell us which version you use.
+
+mcp.json, in Settings → Tools → AI → MCP Servers → Add via JSON:
+```json
+{
+  "mcpServers": {
+    "kanbanmcp": {
+      "httpUrl": "MCP_URL"
+    }
+  }
+}
+```
+
+### Docker Agent
+
+Docker Agent adds a remote MCP server as a toolset in the agent YAML file. Set transport_type to streamable. Docker Agent opens the browser to sign in and caches the tokens.
+
+Agent YAML, in Your agent's YAML file:
+```yaml
+toolsets:
+  - type: mcp
+    remote:
+      url: "MCP_URL"
+      transport_type: streamable
+```
+
+### Raycast
+
+Raycast adds a remote MCP server with the Install MCP Server command. Pick HTTP, paste the URL and use Sign In. Raycast registers itself.
+
+UI only, nothing to write to disk. Raycast lists MCP as a Pro feature.
+
+Install MCP Server, in Raycast → Install MCP Server:
+Server URL: MCP_URL
+1. Run the Install MCP Server command, or choose Install New Server in Manage MCP Servers.
+2. Enter a name, select HTTP as the transport and paste the server URL.
+3. Press Install MCP Server.
+4. Click Sign In, sign in to KanbanMCP and pick personas on the consent screen.
+
+### Dify
+
+Dify adds a remote MCP server in its tools settings. Dynamic Client Registration is on by default, so Dify registers itself and asks you to sign in.
+
+UI only, nothing to write to disk. Dify supports only servers with HTTP transport.
+
+MCP server, in Integrations → Tools → MCP:
+Server URL: MCP_URL
+1. Open Integrations → Tools and select the MCP tab.
+2. Add a server. Enter the server URL, a name and a unique server identifier.
+3. Keep Dynamic Client Registration on.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
+
+### Microsoft Copilot Studio
+
+Copilot Studio adds a remote MCP server as a tool with its onboarding wizard. Choose OAuth 2.0 with Dynamic discovery. Copilot Studio supports Streamable HTTP only.
+
+UI only, nothing to write to disk.
+
+MCP onboarding wizard, in Agent → Tools → Add a tool → New tool → Model Context Protocol:
+Server URL: MCP_URL
+1. Open your agent, go to Tools, select Add a tool, then New tool, then Model Context Protocol.
+2. Enter a server name, a short description and the server URL.
+3. Select OAuth 2.0 as the authentication type and choose Dynamic discovery, then Create.
+4. Sign in to KanbanMCP when asked and pick personas on the consent screen.
+5. Select Add to agent.
+
+### nanobot
+
+nanobot keeps remote servers under tools.mcpServers in config.json. Set type streamableHttp and auth oauth, then click Connect in Apps to sign in.
+
+config.json, in ~/.nanobot/config.json:
+```json
+{
+  "tools": {
+    "mcpServers": {
+      "kanbanmcp": {
+        "type": "streamableHttp",
+        "url": "MCP_URL",
+        "auth": "oauth"
+      }
+    }
+  }
+}
+```
+
+Apps → MCP, in WebUI → Apps → MCP:
+Server URL: MCP_URL
+1. Open Apps → MCP and select Add MCP server.
+2. Pick Custom, select HTTP and paste the server URL.
+3. Set Authentication to OAuth and save.
+4. Select Connect, sign in to KanbanMCP and pick personas on the consent screen.
+
+### Poke
+
+Poke adds an MCP server on its integrations page or with its CLI. Servers that support Dynamic Client Registration work on their own.
+
+The Poke docs do not name the MCP transport. Leave the API key empty.
+
+Integration, in poke.com/integrations/new:
+Server URL: MCP_URL
+1. Open poke.com/integrations/new.
+2. Enter a name and paste the server URL. Leave the API key empty.
+3. Click Create Integration.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
+
+CLI, in Terminal:
+```
+npx poke@latest mcp add MCP_URL -n "kanbanmcp"
 ```
 
 ## Related
