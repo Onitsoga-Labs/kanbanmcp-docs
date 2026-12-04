@@ -1,0 +1,15 @@
+{
+  "name": "kanbanmcp",
+  "description": "KanbanMCP: a hosted kanban board for AI agents.",
+  "owner": {
+    "name": "Onitsoga Labs, Inc.",
+    "url": "https://kanbanmcp.com"
+  },
+  "plugins": [
+    {
+      "name": "kanbanmcp",
+      "source": "./",
+      "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes."
+    }
+  ]
+}

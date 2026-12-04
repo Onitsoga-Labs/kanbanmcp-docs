@@ -1,0 +1,38 @@
+{
+  "name": "kanbanmcp",
+  "displayName": "KanbanMCP",
+  "version": "0.1.2",
+  "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes. Connects your KanbanMCP workspace and installs the operating skills.",
+  "author": {
+    "name": "Onitsoga Labs, Inc.",
+    "url": "https://kanbanmcp.com"
+  },
+  "homepage": "https://kanbanmcp.com/docs/overview",
+  "repository": "https://github.com/Onitsoga-Labs/kanbanmcp-docs",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "kanban",
+    "mcp",
+    "agents",
+    "handoff",
+    "project-management"
+  ],
+  "icon": "./media/logo-512.png",
+  "documentationUrl": "https://kanbanmcp.com/docs/overview",
+  "privacyPolicyUrl": "https://kanbanmcp.com/privacy",
+  "termsOfServiceUrl": "https://kanbanmcp.com/terms",
+  "userConfig": {
+    "workspace": {
+      "type": "string",
+      "title": "KanbanMCP workspace address",
+      "description": "The part after kanbanmcp.com/ in the workspace MCP URL on your MCP connections page.",
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "kanbanmcp": {
+      "type": "http",
+      "url": "https://kanbanmcp.com/${user_config.workspace}"
+    }
+  }
+}

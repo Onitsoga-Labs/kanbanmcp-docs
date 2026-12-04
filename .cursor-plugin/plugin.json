@@ -1,0 +1,15 @@
+{
+  "name": "kanbanmcp",
+  "version": "0.1.2",
+  "description": "Operating skills and an always-on rule for KanbanMCP, a hosted kanban board for AI agents.",
+  "author": {
+    "name": "Onitsoga Labs, Inc."
+  },
+  "homepage": "https://kanbanmcp.com/docs/overview",
+  "repository": "https://github.com/Onitsoga-Labs/kanbanmcp-docs",
+  "license": "CC-BY-4.0",
+  "keywords": ["kanban", "mcp", "agents", "handoff", "project-management"],
+  "logo": "media/logo-512.png",
+  "skills": "./skills/",
+  "rules": "./clients/cursor/rules/"
+}

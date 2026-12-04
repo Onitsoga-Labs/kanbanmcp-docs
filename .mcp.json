@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "kanbanmcp": {
+      "type": "http",
       "url": "https://kanbanmcp.com/your-workspace"
     }
   }

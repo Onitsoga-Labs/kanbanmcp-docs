@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "kanbanmcp": {
+      "url": "https://kanbanmcp.com/${KANBANMCP_WORKSPACE}",
+      "variables": [
+        {
+          "name": "KANBANMCP_WORKSPACE",
+          "title": "KanbanMCP workspace address",
+          "description": "The part after kanbanmcp.com/ in the workspace MCP URL on your MCP connections page.",
+          "link": "https://kanbanmcp.com/signin"
+        }
+      ]
+    }
+  }
+}

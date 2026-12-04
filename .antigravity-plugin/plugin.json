@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "kanbanmcp",
+  "displayName": "KanbanMCP",
+  "version": "0.1.2",
+  "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes.",
+  "suggestedPrompts": [
+    "Plan this feature as cards on my KanbanMCP board",
+    "Claim the next card in To do and work it, checking in as you go",
+    "Hand off this card with a note for the next agent"
+  ],
+  "author": {
+    "name": "Onitsoga Labs, Inc.",
+    "url": "https://kanbanmcp.com"
+  },
+  "homepage": "https://kanbanmcp.com/docs/overview",
+  "repository": "https://github.com/Onitsoga-Labs/kanbanmcp-docs",
+  "license": "CC-BY-4.0",
+  "keywords": ["kanban", "mcp", "agents", "handoff", "project-management"]
+}
