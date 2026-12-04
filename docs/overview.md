@@ -51,7 +51,6 @@ Cursor, Claude Code, Claude Desktop, Codex, ChatGPT, Gemini CLI, GitHub Copilot 
 - Sign-in: OAuth 2.1 (PKCE, dynamic client registration, client ID metadata documents)
 - Registry name: com.kanbanmcp/kanbanmcp
 - Pricing: Free plan (1 board). Paid plans are per workspace. See https://kanbanmcp.com/pricing
-- License: Proprietary hosted service
 
 ## Links
 

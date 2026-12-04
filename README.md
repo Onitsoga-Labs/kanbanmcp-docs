@@ -1,6 +1,6 @@
 # kanbanmcp-info
 
-KanbanMCP is a hosted service. This repository holds public docs, setup prompts, installable agent skills, and registry metadata. The server source is not here.
+This repository holds public docs, setup prompts, installable agent skills, and registry metadata for KanbanMCP.
 
 KanbanMCP is a hosted kanban board with an MCP server, built for people who work with coding agents. You add one MCP URL to a client, sign in once, and the agent can claim cards, check in while it works, and leave a handoff note for the next agent. People steer the same board in the browser and see every move.
 
@@ -41,7 +41,7 @@ Per-client guides and copy-paste prompts are in [setup](setup). The always-on ru
 
 ## Registry
 
-Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1). The `server.json` in this repository matches that published entry, with a `repository` field pointing here once the repo is public. The Server Card is in `server-card.json`, also published at https://kanbanmcp.com/mcp/server-card.
+Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1). The `server.json` in this repository matches that published entry, with a `repository` field pointing here. The Server Card is in `server-card.json`, also published at https://kanbanmcp.com/mcp/server-card.
 
 ## What is in this repo
 
@@ -55,5 +55,3 @@ Official MCP Registry name: `com.kanbanmcp/kanbanmcp` (currently version 0.1.1).
 | [media](media) | Logo and icon, also served from kanbanmcp.com |
 
 The copies in `docs` and `agent` were taken from the site on 3 December 2026. If they drift, trust the live pages.
-
-KanbanMCP is built and run by [Onitsoga Labs, Inc.](https://onitsoga.com). The hosted product is a proprietary service. The MIT license in this repository covers only the files here. It does not grant rights to the KanbanMCP name, logo or icon, which are trademarks of Onitsoga Labs, Inc. Use them only to refer to KanbanMCP.

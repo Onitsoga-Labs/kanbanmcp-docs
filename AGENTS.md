@@ -1,6 +1,6 @@
 # Rules for agents in this repo
 
-This repo is public. Anyone can read it, and its history stays public for ever. It holds only what helps people, MCP registries and listing sites find and connect KanbanMCP. The server source is private and is not here.
+This repo is public. Anyone can read it, and its history stays public for ever. It holds only what helps people, MCP registries and listing sites find and connect KanbanMCP.
 
 ## What may go in
 
