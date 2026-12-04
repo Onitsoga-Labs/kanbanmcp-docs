@@ -1,0 +1,18 @@
+{
+  "name": "kanbanmcp",
+  "version": "0.1.1",
+  "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes.",
+  "settings": [
+    {
+      "name": "Workspace address",
+      "description": "Your workspace address from the KanbanMCP MCP connections page (the part after kanbanmcp.com/).",
+      "envVar": "KANBANMCP_WORKSPACE"
+    }
+  ],
+  "mcpServers": {
+    "kanbanmcp": {
+      "url": "https://kanbanmcp.com/${KANBANMCP_WORKSPACE}",
+      "type": "http"
+    }
+  }
+}
