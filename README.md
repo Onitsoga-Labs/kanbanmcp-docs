@@ -1,4 +1,4 @@
-# kanbanmcp-info
+# kanbanmcp-docs
 
 This repository holds public docs, setup prompts, installable agent skills, and registry metadata for KanbanMCP.
 
