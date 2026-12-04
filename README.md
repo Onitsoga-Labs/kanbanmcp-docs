@@ -1,4 +1,5 @@
 # kanbanmcp-docs
+[![Remote MCP Status](https://remotemcp.net/api/badge/status/kanbanmcp.svg)](https://remotemcp.net/servers/kanbanmcp)
 
 This repository holds public docs, setup prompts, installable agent skills, and registry metadata for KanbanMCP.
 
