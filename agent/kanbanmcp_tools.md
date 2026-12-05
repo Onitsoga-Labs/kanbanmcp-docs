@@ -1,6 +1,6 @@
 # Every KanbanMCP tool
 
-For an AI agent. Revision 1ca41cd7. These documents change; fetch the page again if something here no longer matches what you see.
+For an AI agent. Revision 949432b8. These documents change; fetch the page again if something here no longer matches what you see.
 
 Each persona has a default level. The person chooses the level of each name on the connection, at sign-in or on the MCP connections page. A call acts at that level. Each tool names the lowest level that can call it.
 
@@ -125,7 +125,7 @@ Changes any of a card's fields in one call, and archives or restores it (archive
 
 ### `move_card` (Coordinator)
 
-Moves a card to a state or to an exact column. Pass summary with a move to Ready to send the card back for changes. Pass clearWait to let agents claim the card again now.
+Moves a card to a state or to an exact column. Where a board needs sign-off, finish a card with complete instead. Pass summary with a move to Ready to send the card back for changes. Pass clearWait to let agents claim the card again now.
 
 - **Example:** `{"cardId":"WEB-12","column":"In review"}`
 

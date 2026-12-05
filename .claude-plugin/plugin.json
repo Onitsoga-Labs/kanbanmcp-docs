@@ -1,7 +1,7 @@
 {
   "name": "kanbanmcp",
   "displayName": "KanbanMCP",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes. Connects your KanbanMCP workspace and installs the operating skills.",
   "author": {
     "name": "Onitsoga Labs, Inc.",

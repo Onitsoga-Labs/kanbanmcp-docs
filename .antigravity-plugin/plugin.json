@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "kanbanmcp",
   "displayName": "KanbanMCP",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes.",
   "suggestedPrompts": [
     "Plan this feature as cards on my KanbanMCP board",

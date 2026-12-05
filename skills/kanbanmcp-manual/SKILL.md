@@ -84,7 +84,6 @@ Priority is 3 urgent, 2 high, 1 normal, 0 low. Most cards are normal. `claim_nex
 - Use 1 unless the person or the work says otherwise.
 - Use 2 when the person asks, or when the work fixes a broken core flow, lost data or a security problem.
 - Use 0 when the person says the card can wait. Use 3 only when the person says so.
-- `assignee` must be a persona that exists. A person's name is not a persona.
 
 ## Claim a card by id
 
@@ -251,7 +250,7 @@ A card's `acceptance` says what done means. A reviewer writes one line for each 
 
 A reviewer reads the checklist and the last note before the diff. An unchecked item needs a reason in the handoff.
 
-`complete` moves a card to Done, or to Review when a question on it still waits for a person.
+`complete` moves a card to Done, or to Review when a question on it still waits for a person. Pass `column` to pick the Done column. Do not change sign-off settings.
 
 ## Limits to know
 
