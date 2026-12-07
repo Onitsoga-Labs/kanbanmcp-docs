@@ -2,7 +2,7 @@
 
 Live guide: https://kanbanmcp.com/agents/codex
 
-Codex CLI, IDE extension and desktop share config.toml. Run codex mcp add, then codex mcp login. The desktop app needs Restart and the IDE extension needs Restart extension to see a new server.
+Codex CLI, IDE extension and desktop share config.toml. Run codex mcp add, then codex mcp login. The desktop app needs Restart and the IDE extension needs Restart extension to see a new server. There, select Authenticate when it asks.
 
 Replace `your-workspace` with the address shown on the MCP connections page after you [sign in](https://kanbanmcp.com/signin).
 
@@ -35,18 +35,15 @@ I use Codex. Confirm that if you can tell; if you cannot, assume it is right.
 
 Config for Codex (URL only, no token or header):
 CLI, in Terminal:
-```
 codex mcp add kanbanmcp --url https://kanbanmcp.com/your-workspace
 codex mcp login kanbanmcp
-```
 
 Or config.toml, in ~/.codex/config.toml:
-```toml
 [mcp_servers.kanbanmcp]
 url = "https://kanbanmcp.com/your-workspace"
-```
 
-About Codex: Codex CLI, IDE extension and desktop share config.toml. Run codex mcp add, then codex mcp login. The desktop app needs Restart and the IDE extension needs Restart extension to see a new server.
+
+About Codex: Codex CLI, IDE extension and desktop share config.toml. Run codex mcp add, then codex mcp login. The desktop app needs Restart and the IDE extension needs Restart extension to see a new server. There, select Authenticate when it asks.
 
 Steps:
 1. If you already have a tool named get_setup, go to step 3.

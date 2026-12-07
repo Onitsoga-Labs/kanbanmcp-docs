@@ -1,6 +1,6 @@
 # Add KanbanMCP to your app, exactly
 
-For an AI agent. Revision b262dfd6. These documents change; fetch the page again if something here no longer matches what you see.
+For an AI agent. Revision 87c5e33d. These documents change; fetch the page again if something here no longer matches what you see.
 
 Find your app, replace MCP_URL with the MCP URL, and add it as a remote MCP server named `kanbanmcp`. If your app is not here, use the shape in `https://kanbanmcp.com/agent/kanbanmcp_connect.md` and your app's own MCP documentation. The sign-in is always OAuth in the browser: there is no token to paste.
 
@@ -10,9 +10,9 @@ Find your app, replace MCP_URL with the MCP URL, and add it as a remote MCP serv
 | Claude Code | Terminal | CLI, .mcp.json, Desktop app |
 | Claude Desktop | Chat app | Custom connector |
 | Codex | Terminal | CLI, config.toml |
-| ChatGPT | Chat app | Developer-mode app |
+| ChatGPT | Chat app | Custom MCP server |
 | Grok Build | Terminal | config.toml, CLI |
-| Grok Bot | Chat app | In chat |
+| Grok Bot | Chat app | Custom connector |
 | Gemini CLI | Terminal | CLI, settings.json |
 | Antigravity | Editor | mcp_config.json |
 | GitHub Copilot (VS Code) | Editor | .vscode/mcp.json, .mcp.json |
@@ -95,7 +95,7 @@ Desktop app, in the Code tab:
 Server URL: MCP_URL
 1. Click + next to the prompt box, then Connectors.
 2. Choose Add custom connector and paste the server URL.
-3. Pick Sign in now and Use Claude's published identity, then Add.
+3. Confirm the sign-in method, then click Add.
 4. Click Connect, sign in to KanbanMCP and pick personas on the consent screen.
 5. Start a new Code session.
 
@@ -105,16 +105,17 @@ Claude Desktop and claude.ai add remote MCP as a custom connector. It registers 
 
 UI only, nothing to write to disk.
 
-Custom connector, in Settings → Connectors → Add custom connector:
+Custom connector, in Customize → Connectors → Add custom connector:
 Server URL: MCP_URL
-1. Open Settings → Connectors → Add custom connector.
-2. Paste the server URL.
-3. Pick Sign in now and Use Claude's published identity (Claude registers itself).
-4. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Open Customize → Connectors.
+2. Click + Add, then Add custom connector.
+3. Paste the server URL, click Continue and check the name.
+4. Confirm the sign-in method, then click Add.
+5. Click Connect, sign in to KanbanMCP and pick personas on the consent screen.
 
 ### Codex
 
-Codex CLI, IDE extension and desktop share config.toml. Run codex mcp add, then codex mcp login. The desktop app needs Restart and the IDE extension needs Restart extension to see a new server.
+Codex CLI, IDE extension and desktop share config.toml. Run codex mcp add, then codex mcp login. The desktop app needs Restart and the IDE extension needs Restart extension to see a new server. There, select Authenticate when it asks.
 
 CLI, in Terminal:
 ```
@@ -130,15 +131,17 @@ url = "MCP_URL"
 
 ### ChatGPT
 
-ChatGPT connects to remote MCP in developer mode (Plus, Pro, Business, Enterprise, Edu on web). It registers via CIMD or DCR.
+ChatGPT on the web adds a remote MCP server as a custom MCP server under Plugins. It registers via CIMD or DCR.
 
-UI only, nothing to write to disk. Needs developer mode on your plan.
+UI only, nothing to write to disk. Full access needs a ChatGPT Business, Enterprise or Edu plan. ChatGPT Pro can only read and fetch.
 
-Developer-mode app, in Settings → Security and login → Developer mode, then Plugins → add:
+Custom MCP server, in Plugins → + → Add custom MCP server:
 Server URL: MCP_URL
-1. Turn on developer mode.
-2. Add a custom connector and paste the server URL; choose OAuth.
-3. Scan tools, sign in to KanbanMCP, and pick personas on the consent screen.
+1. Open Plugins, select the plus button, then Add custom MCP server.
+2. Enter a name and paste the server URL.
+3. Choose OAuth for authentication.
+4. Review the warning, select Create as a plugin, then install it.
+5. Sign in to KanbanMCP and pick personas on the consent screen.
 
 ### Grok Build
 
@@ -157,15 +160,16 @@ grok mcp add --transport http kanbanmcp MCP_URL
 
 ### Grok Bot
 
-Grok Bot adds remote MCP through its plugins, set up in chat. OAuth sign-in follows.
+Grok Bot adds a remote MCP server as a custom connector in Connect apps. It signs in with OAuth in your browser.
 
 UI only, nothing to write to disk.
 
-In chat, in Grok Bot chat:
+Custom connector, in Connect apps → Add a custom connector:
 Server URL: MCP_URL
-1. Ask Grok Bot to add a remote MCP plugin.
-2. Paste the server URL when it asks.
-3. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Open Connect apps and choose Add a custom connector.
+2. Enter a name, pick Remote HTTPS and paste the server URL. Leave the headers and Client ID empty.
+3. Choose Add plugin, then Authenticate in the browser.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
 
 ### Gemini CLI
 
@@ -191,7 +195,7 @@ settings.json, in ~/.gemini/settings.json:
 
 ### Antigravity
 
-Antigravity reads mcp_config.json. The field is serverUrl, and the app ignores url.
+Antigravity reads mcp_config.json. Use serverUrl. The field url also works, but httpUrl does not.
 
 mcp_config.json, in ~/.gemini/config/mcp_config.json:
 ```json
@@ -498,9 +502,10 @@ UI only, nothing to write to disk.
 
 External tool server, in Admin → Settings → Integrations → External Tool Servers:
 Server URL: MCP_URL
-1. Add a server; set Type to MCP (Streamable HTTP).
-2. Paste the URL and choose OAuth 2.1.
-3. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Under External Tool Servers, click + Add Connection.
+2. Set Type to MCP (Streamable HTTP) and paste the URL.
+3. Choose OAuth 2.1 as the auth type.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
 
 ### Replit
 

@@ -2,7 +2,7 @@
 
 Live guide: https://kanbanmcp.com/agents/antigravity
 
-Antigravity reads mcp_config.json. The field is serverUrl, and the app ignores url.
+Antigravity reads mcp_config.json. Use serverUrl. The field url also works, but httpUrl does not.
 
 Replace `your-workspace` with the address shown on the MCP connections page after you [sign in](https://kanbanmcp.com/signin).
 
@@ -33,7 +33,6 @@ I use Antigravity. Confirm that if you can tell; if you cannot, assume it is rig
 
 Config for Antigravity (URL only, no token or header):
 mcp_config.json, in ~/.gemini/config/mcp_config.json:
-```json
 {
   "mcpServers": {
     "kanbanmcp": {
@@ -41,9 +40,8 @@ mcp_config.json, in ~/.gemini/config/mcp_config.json:
     }
   }
 }
-```
 
-About Antigravity: Antigravity reads mcp_config.json. The field is serverUrl, and the app ignores url.
+About Antigravity: Antigravity reads mcp_config.json. Use serverUrl. The field url also works, but httpUrl does not.
 
 Steps:
 1. If you already have a tool named get_setup, go to step 3.

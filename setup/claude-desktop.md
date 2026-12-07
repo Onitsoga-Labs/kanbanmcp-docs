@@ -10,13 +10,14 @@ Replace `your-workspace` with the address shown on the MCP connections page afte
 
 ## Config
 
-**Custom connector**, in `Settings → Connectors → Add custom connector`:
+**Custom connector**, in `Customize → Connectors → Add custom connector`:
 
 Server URL: https://kanbanmcp.com/your-workspace
-1. Open Settings → Connectors → Add custom connector.
-2. Paste the server URL.
-3. Pick Sign in now and Use Claude's published identity (Claude registers itself).
-4. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Open Customize → Connectors.
+2. Click + Add, then Add custom connector.
+3. Paste the server URL, click Continue and check the name.
+4. Confirm the sign-in method, then click Add.
+5. Click Connect, sign in to KanbanMCP and pick personas on the consent screen.
 
 ## Copy-paste prompt
 
@@ -30,12 +31,13 @@ It is remote MCP over HTTPS (the streamable HTTP transport). Sign-in is OAuth in
 I use Claude Desktop. Confirm that if you can tell; if you cannot, assume it is right.
 
 Config for Claude Desktop (URL only, no token or header):
-Custom connector, in Settings → Connectors → Add custom connector:
+Custom connector, in Customize → Connectors → Add custom connector:
 Server URL: https://kanbanmcp.com/your-workspace
-1. Open Settings → Connectors → Add custom connector.
-2. Paste the server URL.
-3. Pick Sign in now and Use Claude's published identity (Claude registers itself).
-4. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Open Customize → Connectors.
+2. Click + Add, then Add custom connector.
+3. Paste the server URL, click Continue and check the name.
+4. Confirm the sign-in method, then click Add.
+5. Click Connect, sign in to KanbanMCP and pick personas on the consent screen.
 
 About Claude Desktop: Claude Desktop and claude.ai add remote MCP as a custom connector. It registers itself and opens the sign-in.
 Note: UI only, nothing to write to disk.

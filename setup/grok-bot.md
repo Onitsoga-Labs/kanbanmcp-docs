@@ -2,7 +2,7 @@
 
 Live guide: https://kanbanmcp.com/agents/grok-bot
 
-Grok Bot adds remote MCP through its plugins, set up in chat. OAuth sign-in follows.
+Grok Bot adds a remote MCP server as a custom connector in Connect apps. It signs in with OAuth in your browser.
 
 UI only, nothing to write to disk.
 
@@ -10,12 +10,13 @@ Replace `your-workspace` with the address shown on the MCP connections page afte
 
 ## Config
 
-**In chat**, in `Grok Bot chat`:
+**Custom connector**, in `Connect apps → Add a custom connector`:
 
 Server URL: https://kanbanmcp.com/your-workspace
-1. Ask Grok Bot to add a remote MCP plugin.
-2. Paste the server URL when it asks.
-3. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Open Connect apps and choose Add a custom connector.
+2. Enter a name, pick Remote HTTPS and paste the server URL. Leave the headers and Client ID empty.
+3. Choose Add plugin, then Authenticate in the browser.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
 
 ## Copy-paste prompt
 
@@ -29,13 +30,14 @@ It is remote MCP over HTTPS (the streamable HTTP transport). Sign-in is OAuth in
 I use Grok Bot. Confirm that if you can tell; if you cannot, assume it is right.
 
 Config for Grok Bot (URL only, no token or header):
-In chat, in Grok Bot chat:
+Custom connector, in Connect apps → Add a custom connector:
 Server URL: https://kanbanmcp.com/your-workspace
-1. Ask Grok Bot to add a remote MCP plugin.
-2. Paste the server URL when it asks.
-3. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Open Connect apps and choose Add a custom connector.
+2. Enter a name, pick Remote HTTPS and paste the server URL. Leave the headers and Client ID empty.
+3. Choose Add plugin, then Authenticate in the browser.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
 
-About Grok Bot: Grok Bot adds remote MCP through its plugins, set up in chat. OAuth sign-in follows.
+About Grok Bot: Grok Bot adds a remote MCP server as a custom connector in Connect apps. It signs in with OAuth in your browser.
 Note: UI only, nothing to write to disk.
 
 Steps:

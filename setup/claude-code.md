@@ -35,7 +35,7 @@ claude mcp login kanbanmcp
 Server URL: https://kanbanmcp.com/your-workspace
 1. Click + next to the prompt box, then Connectors.
 2. Choose Add custom connector and paste the server URL.
-3. Pick Sign in now and Use Claude's published identity, then Add.
+3. Confirm the sign-in method, then click Add.
 4. Click Connect, sign in to KanbanMCP and pick personas on the consent screen.
 5. Start a new Code session.
 
@@ -52,13 +52,10 @@ I use Claude Code. Confirm that if you can tell; if you cannot, assume it is rig
 
 Config for Claude Code (URL only, no token or header):
 CLI, in Terminal:
-```
 claude mcp add --transport http kanbanmcp https://kanbanmcp.com/your-workspace
 claude mcp login kanbanmcp
-```
 
 Or .mcp.json, in Project .mcp.json:
-```json
 {
   "mcpServers": {
     "kanbanmcp": {
@@ -67,13 +64,12 @@ Or .mcp.json, in Project .mcp.json:
     }
   }
 }
-```
 
 Or Desktop app, in the Code tab:
 Server URL: https://kanbanmcp.com/your-workspace
 1. Click + next to the prompt box, then Connectors.
 2. Choose Add custom connector and paste the server URL.
-3. Pick Sign in now and Use Claude's published identity, then Add.
+3. Confirm the sign-in method, then click Add.
 4. Click Connect, sign in to KanbanMCP and pick personas on the consent screen.
 5. Start a new Code session.
 

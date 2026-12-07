@@ -1,6 +1,6 @@
 {
   "name": "kanbanmcp",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Operating skills and an always-on rule for KanbanMCP, a hosted kanban board for AI agents.",
   "author": {
     "name": "Onitsoga Labs, Inc."

@@ -2,20 +2,22 @@
 
 Live guide: https://kanbanmcp.com/agents/chatgpt
 
-ChatGPT connects to remote MCP in developer mode (Plus, Pro, Business, Enterprise, Edu on web). It registers via CIMD or DCR.
+ChatGPT on the web adds a remote MCP server as a custom MCP server under Plugins. It registers via CIMD or DCR.
 
-UI only, nothing to write to disk. Needs developer mode on your plan.
+UI only, nothing to write to disk. Full access needs a ChatGPT Business, Enterprise or Edu plan. ChatGPT Pro can only read and fetch.
 
 Replace `your-workspace` with the address shown on the MCP connections page after you [sign in](https://kanbanmcp.com/signin).
 
 ## Config
 
-**Developer-mode app**, in `Settings → Security and login → Developer mode, then Plugins → add`:
+**Custom MCP server**, in `Plugins → + → Add custom MCP server`:
 
 Server URL: https://kanbanmcp.com/your-workspace
-1. Turn on developer mode.
-2. Add a custom connector and paste the server URL; choose OAuth.
-3. Scan tools, sign in to KanbanMCP, and pick personas on the consent screen.
+1. Open Plugins, select the plus button, then Add custom MCP server.
+2. Enter a name and paste the server URL.
+3. Choose OAuth for authentication.
+4. Review the warning, select Create as a plugin, then install it.
+5. Sign in to KanbanMCP and pick personas on the consent screen.
 
 ## Copy-paste prompt
 
@@ -29,14 +31,16 @@ It is remote MCP over HTTPS (the streamable HTTP transport). Sign-in is OAuth in
 I use ChatGPT. Confirm that if you can tell; if you cannot, assume it is right.
 
 Config for ChatGPT (URL only, no token or header):
-Developer-mode app, in Settings → Security and login → Developer mode, then Plugins → add:
+Custom MCP server, in Plugins → + → Add custom MCP server:
 Server URL: https://kanbanmcp.com/your-workspace
-1. Turn on developer mode.
-2. Add a custom connector and paste the server URL; choose OAuth.
-3. Scan tools, sign in to KanbanMCP, and pick personas on the consent screen.
+1. Open Plugins, select the plus button, then Add custom MCP server.
+2. Enter a name and paste the server URL.
+3. Choose OAuth for authentication.
+4. Review the warning, select Create as a plugin, then install it.
+5. Sign in to KanbanMCP and pick personas on the consent screen.
 
-About ChatGPT: ChatGPT connects to remote MCP in developer mode (Plus, Pro, Business, Enterprise, Edu on web). It registers via CIMD or DCR.
-Note: UI only, nothing to write to disk. Needs developer mode on your plan.
+About ChatGPT: ChatGPT on the web adds a remote MCP server as a custom MCP server under Plugins. It registers via CIMD or DCR.
+Note: UI only, nothing to write to disk. Full access needs a ChatGPT Business, Enterprise or Edu plan. ChatGPT Pro can only read and fetch.
 
 Steps:
 1. If you already have a tool named get_setup, go to step 3.

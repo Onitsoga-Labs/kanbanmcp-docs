@@ -13,9 +13,10 @@ Replace `your-workspace` with the address shown on the MCP connections page afte
 **External tool server**, in `Admin → Settings → Integrations → External Tool Servers`:
 
 Server URL: https://kanbanmcp.com/your-workspace
-1. Add a server; set Type to MCP (Streamable HTTP).
-2. Paste the URL and choose OAuth 2.1.
-3. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Under External Tool Servers, click + Add Connection.
+2. Set Type to MCP (Streamable HTTP) and paste the URL.
+3. Choose OAuth 2.1 as the auth type.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
 
 ## Copy-paste prompt
 
@@ -31,9 +32,10 @@ I use Open WebUI. Confirm that if you can tell; if you cannot, assume it is righ
 Config for Open WebUI (URL only, no token or header):
 External tool server, in Admin → Settings → Integrations → External Tool Servers:
 Server URL: https://kanbanmcp.com/your-workspace
-1. Add a server; set Type to MCP (Streamable HTTP).
-2. Paste the URL and choose OAuth 2.1.
-3. Sign in to KanbanMCP and pick personas on the consent screen.
+1. Under External Tool Servers, click + Add Connection.
+2. Set Type to MCP (Streamable HTTP) and paste the URL.
+3. Choose OAuth 2.1 as the auth type.
+4. Sign in to KanbanMCP and pick personas on the consent screen.
 
 About Open WebUI: Open WebUI 0.6.31+ adds MCP under Admin → Settings → Integrations → External Tool Servers. Streamable HTTP only.
 Note: UI only, nothing to write to disk.
