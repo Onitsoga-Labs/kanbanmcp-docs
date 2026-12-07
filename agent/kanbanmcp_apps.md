@@ -1,6 +1,6 @@
 # Add KanbanMCP to your app, exactly
 
-For an AI agent. Revision 87c5e33d. These documents change; fetch the page again if something here no longer matches what you see.
+For an AI agent. Revision 9a029516. These documents change; fetch the page again if something here no longer matches what you see.
 
 Find your app, replace MCP_URL with the MCP URL, and add it as a remote MCP server named `kanbanmcp`. If your app is not here, use the shape in `https://kanbanmcp.com/agent/kanbanmcp_connect.md` and your app's own MCP documentation. The sign-in is always OAuth in the browser: there is no token to paste.
 
@@ -54,7 +54,7 @@ Find your app, replace MCP_URL with the MCP URL, and add it as a remote MCP serv
 
 ### Cursor
 
-Cursor reads ~/.cursor/mcp.json (global) and .cursor/mcp.json (project). Add one url entry; Cursor opens the sign-in on first use.
+Cursor is now the Grok Build desktop app. It reads ~/.cursor/mcp.json (global) and .cursor/mcp.json (project). Add one url entry; it opens the sign-in on first use.
 
 mcp.json, in ~/.cursor/mcp.json:
 ```json

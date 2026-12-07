@@ -2,7 +2,7 @@
 
 Live guide: https://kanbanmcp.com/agents/cursor
 
-Cursor reads ~/.cursor/mcp.json (global) and .cursor/mcp.json (project). Add one url entry; Cursor opens the sign-in on first use.
+Cursor is now the Grok Build desktop app. It reads ~/.cursor/mcp.json (global) and .cursor/mcp.json (project). Add one url entry; it opens the sign-in on first use.
 
 Replace `your-workspace` with the address shown on the MCP connections page after you [sign in](https://kanbanmcp.com/signin).
 
@@ -33,7 +33,6 @@ I use Cursor. Confirm that if you can tell; if you cannot, assume it is right.
 
 Config for Cursor (URL only, no token or header):
 mcp.json, in ~/.cursor/mcp.json:
-```json
 {
   "mcpServers": {
     "kanbanmcp": {
@@ -41,9 +40,8 @@ mcp.json, in ~/.cursor/mcp.json:
     }
   }
 }
-```
 
-About Cursor: Cursor reads ~/.cursor/mcp.json (global) and .cursor/mcp.json (project). Add one url entry; Cursor opens the sign-in on first use.
+About Cursor: Cursor is now the Grok Build desktop app. It reads ~/.cursor/mcp.json (global) and .cursor/mcp.json (project). Add one url entry; it opens the sign-in on first use.
 
 Steps:
 1. If you already have a tool named get_setup, go to step 3.

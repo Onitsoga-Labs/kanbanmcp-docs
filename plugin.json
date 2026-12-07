@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kanbanmcp",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Operating skills for KanbanMCP, a hosted kanban board for AI agents: claim cards, check in while working, hand off with notes.",
   "author": {
     "name": "Onitsoga Labs, Inc.",

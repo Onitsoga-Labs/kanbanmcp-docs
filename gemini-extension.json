@@ -1,6 +1,6 @@
 {
   "name": "kanbanmcp",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Hosted kanban board for AI agents: claim cards, check in while working, hand off with notes.",
   "settings": [
     {
